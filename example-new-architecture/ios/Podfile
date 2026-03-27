@@ -17,18 +17,6 @@ if linkage != nil
 end
 
 target 'DdSdkReactNativeExample' do
-    # FIXME: Temporary until mobile heatmaps is released
-  dd_sdk_ios_source = { :git => 'https://github.com/DataDog/dd-sdk-ios.git', :branch => 'feature/mobile-heatmaps' }
-  pod 'DatadogCore', dd_sdk_ios_source
-  pod 'DatadogInternal', dd_sdk_ios_source
-  pod 'DatadogLogs', dd_sdk_ios_source
-  pod 'DatadogTrace', dd_sdk_ios_source
-  pod 'DatadogRUM', dd_sdk_ios_source
-  pod 'DatadogCrashReporting', dd_sdk_ios_source
-  pod 'DatadogFlags', dd_sdk_ios_source
-  pod 'DatadogWebViewTracking', dd_sdk_ios_source
-  pod 'DatadogSessionReplay', dd_sdk_ios_source
-
   pod 'DatadogSDKReactNative', :path => '../../packages/core/DatadogSDKReactNative.podspec', :testspecs => ['Tests']
 
   config = use_native_modules!
