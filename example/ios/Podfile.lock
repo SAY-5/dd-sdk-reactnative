@@ -1,39 +1,39 @@
 PODS:
   - boost (1.84.0)
-  - DatadogCore (3.8.2):
-    - DatadogInternal (= 3.8.2)
-  - DatadogCrashReporting (3.8.2):
-    - DatadogInternal (= 3.8.2)
+  - DatadogCore (3.9.0):
+    - DatadogInternal (= 3.9.0)
+  - DatadogCrashReporting (3.9.0):
+    - DatadogInternal (= 3.9.0)
     - KSCrash/Filters (= 2.5.0)
     - KSCrash/Recording (= 2.5.0)
-  - DatadogFlags (3.8.2):
-    - DatadogInternal (= 3.8.2)
-  - DatadogInternal (3.8.2)
-  - DatadogLogs (3.8.2):
-    - DatadogInternal (= 3.8.2)
-  - DatadogRUM (3.8.2):
-    - DatadogInternal (= 3.8.2)
+  - DatadogFlags (3.9.0):
+    - DatadogInternal (= 3.9.0)
+  - DatadogInternal (3.9.0)
+  - DatadogLogs (3.9.0):
+    - DatadogInternal (= 3.9.0)
+  - DatadogRUM (3.9.0):
+    - DatadogInternal (= 3.9.0)
   - DatadogSDKReactNative (3.2.0):
-    - DatadogCore (= 3.8.2)
-    - DatadogCrashReporting (= 3.8.2)
-    - DatadogFlags (= 3.8.2)
-    - DatadogLogs (= 3.8.2)
-    - DatadogRUM (= 3.8.2)
-    - DatadogTrace (= 3.8.2)
-    - DatadogWebViewTracking (= 3.8.2)
+    - DatadogCore (= 3.9.0)
+    - DatadogCrashReporting (= 3.9.0)
+    - DatadogFlags (= 3.9.0)
+    - DatadogLogs (= 3.9.0)
+    - DatadogRUM (= 3.9.0)
+    - DatadogTrace (= 3.9.0)
+    - DatadogWebViewTracking (= 3.9.0)
     - React-Core
   - DatadogSDKReactNative/Tests (3.2.0):
-    - DatadogCore (= 3.8.2)
-    - DatadogCrashReporting (= 3.8.2)
-    - DatadogFlags (= 3.8.2)
-    - DatadogLogs (= 3.8.2)
-    - DatadogRUM (= 3.8.2)
-    - DatadogTrace (= 3.8.2)
-    - DatadogWebViewTracking (= 3.8.2)
+    - DatadogCore (= 3.9.0)
+    - DatadogCrashReporting (= 3.9.0)
+    - DatadogFlags (= 3.9.0)
+    - DatadogLogs (= 3.9.0)
+    - DatadogRUM (= 3.9.0)
+    - DatadogTrace (= 3.9.0)
+    - DatadogWebViewTracking (= 3.9.0)
     - React-Core
   - DatadogSDKReactNativeSessionReplay (3.2.0):
     - DatadogSDKReactNative
-    - DatadogSessionReplay (= 3.8.2)
+    - DatadogSessionReplay (= 3.9.0)
     - DoubleConversion
     - glog
     - hermes-engine
@@ -56,7 +56,7 @@ PODS:
     - Yoga
   - DatadogSDKReactNativeSessionReplay/Tests (3.2.0):
     - DatadogSDKReactNative
-    - DatadogSessionReplay (= 3.8.2)
+    - DatadogSessionReplay (= 3.9.0)
     - DoubleConversion
     - glog
     - hermes-engine
@@ -79,24 +79,24 @@ PODS:
     - ReactCommon/turbomodule/core
     - Yoga
   - DatadogSDKReactNativeWebView (3.2.0):
-    - DatadogInternal (= 3.8.2)
+    - DatadogInternal (= 3.9.0)
     - DatadogSDKReactNative
-    - DatadogWebViewTracking (= 3.8.2)
+    - DatadogWebViewTracking (= 3.9.0)
     - React-Core
   - DatadogSDKReactNativeWebView/Tests (3.2.0):
-    - DatadogInternal (= 3.8.2)
+    - DatadogInternal (= 3.9.0)
     - DatadogSDKReactNative
-    - DatadogWebViewTracking (= 3.8.2)
+    - DatadogWebViewTracking (= 3.9.0)
     - React-Core
     - react-native-webview
     - React-RCTText
-  - DatadogSessionReplay (3.8.2):
-    - DatadogInternal (= 3.8.2)
-  - DatadogTrace (3.8.2):
-    - DatadogInternal (= 3.8.2)
+  - DatadogSessionReplay (3.9.0):
+    - DatadogInternal (= 3.9.0)
+  - DatadogTrace (3.9.0):
+    - DatadogInternal (= 3.9.0)
     - OpenTelemetry-Swift-Api (~> 2.3.0)
-  - DatadogWebViewTracking (3.8.2):
-    - DatadogInternal (= 3.8.2)
+  - DatadogWebViewTracking (3.9.0):
+    - DatadogInternal (= 3.9.0)
   - DoubleConversion (1.1.6)
   - fast_float (6.1.4)
   - FBLazyVector (0.76.9)
@@ -2031,47 +2031,47 @@ EXTERNAL SOURCES:
 
 CHECKOUT OPTIONS:
   DatadogCore:
-    :commit: 971027bb3d583646c7d333cbfcd53353f2cb22ed
+    :commit: 368ac4e76e8209da6d92092df3b862e902e99a4b
     :git: https://github.com/DataDog/dd-sdk-ios.git
   DatadogCrashReporting:
-    :commit: 971027bb3d583646c7d333cbfcd53353f2cb22ed
+    :commit: 368ac4e76e8209da6d92092df3b862e902e99a4b
     :git: https://github.com/DataDog/dd-sdk-ios.git
   DatadogFlags:
-    :commit: 971027bb3d583646c7d333cbfcd53353f2cb22ed
+    :commit: 368ac4e76e8209da6d92092df3b862e902e99a4b
     :git: https://github.com/DataDog/dd-sdk-ios.git
   DatadogInternal:
-    :commit: 971027bb3d583646c7d333cbfcd53353f2cb22ed
+    :commit: 368ac4e76e8209da6d92092df3b862e902e99a4b
     :git: https://github.com/DataDog/dd-sdk-ios.git
   DatadogLogs:
-    :commit: 971027bb3d583646c7d333cbfcd53353f2cb22ed
+    :commit: 368ac4e76e8209da6d92092df3b862e902e99a4b
     :git: https://github.com/DataDog/dd-sdk-ios.git
   DatadogRUM:
-    :commit: 971027bb3d583646c7d333cbfcd53353f2cb22ed
+    :commit: 368ac4e76e8209da6d92092df3b862e902e99a4b
     :git: https://github.com/DataDog/dd-sdk-ios.git
   DatadogSessionReplay:
-    :commit: 971027bb3d583646c7d333cbfcd53353f2cb22ed
+    :commit: 368ac4e76e8209da6d92092df3b862e902e99a4b
     :git: https://github.com/DataDog/dd-sdk-ios.git
   DatadogTrace:
-    :commit: 971027bb3d583646c7d333cbfcd53353f2cb22ed
+    :commit: 368ac4e76e8209da6d92092df3b862e902e99a4b
     :git: https://github.com/DataDog/dd-sdk-ios.git
   DatadogWebViewTracking:
-    :commit: 971027bb3d583646c7d333cbfcd53353f2cb22ed
+    :commit: 368ac4e76e8209da6d92092df3b862e902e99a4b
     :git: https://github.com/DataDog/dd-sdk-ios.git
 
 SPEC CHECKSUMS:
   boost: 1dca942403ed9342f98334bf4c3621f011aa7946
-  DatadogCore: 4375353a93311e99153ab3bc2fba10fefb295749
-  DatadogCrashReporting: 4eedb27058432691a7e5f1bdcf3f72d8cc7c1a67
-  DatadogFlags: fc732c5fa26259de55e83a13254522b38072d9d1
-  DatadogInternal: a4640f67e249c9b4608e806cf1c8c10b17f66626
-  DatadogLogs: 55e2c1c403e92f952f8ce451854c81f476b04d89
-  DatadogRUM: 738b6b448df9af58ba0455451e628ac81040be04
-  DatadogSDKReactNative: 8369ded03c74c5c847a88f91e5bb013e4e39ef78
-  DatadogSDKReactNativeSessionReplay: 9dc346ee08e327a2cc636426a649c6449d7a5dcb
-  DatadogSDKReactNativeWebView: d390048536cab47d5462713c2bb646a4866c2f25
-  DatadogSessionReplay: 4edcb9997acc8c378048932ffe0dd1e6bf2c18ca
-  DatadogTrace: faefc639bc2dd11a8ebbf9cbddf830b68eb62d1d
-  DatadogWebViewTracking: 50afac044e278ac0165c082b6b65dd8327fdefb4
+  DatadogCore: 89fb008d6b78b62e4061cd4c704396f0b7e46b83
+  DatadogCrashReporting: db18fc14bc29bcc45b8c350ec784cfcf9e74e4b3
+  DatadogFlags: d9ad6976e9a658222409352b6d1bf299c3badb19
+  DatadogInternal: 40bba2d49b90331a17cefb3890052783dadd42ac
+  DatadogLogs: 12aaf064dd51c79283809ced0b1a32076b492203
+  DatadogRUM: d8efe06473a6f02cb7f23a1d0115777564bc1a32
+  DatadogSDKReactNative: 32513baeea0d76622b1a16ac14cb82a24a95f481
+  DatadogSDKReactNativeSessionReplay: d37d767928549ccc4c9e98c0f07a006143b1ba27
+  DatadogSDKReactNativeWebView: bd49331a2a1918395046ad0f7eedd5ec7975055b
+  DatadogSessionReplay: 47c48403e3c6b7b25c93fac6eca96f247e79d0ff
+  DatadogTrace: 8aa62f22397f9e9a7a2bb35e50c94d4c1370df5b
+  DatadogWebViewTracking: 26d6b93163f320920e72e7c85eff443298aca370
   DoubleConversion: f16ae600a246532c4020132d54af21d0ddb2a385
   fast_float: 06eeec4fe712a76acc9376682e4808b05ce978b6
   FBLazyVector: 7605ea4810e0e10ae4815292433c09bf4324ba45
